@@ -1,2 +1,21 @@
+# Secrets
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime data written by the research server
+papers/
+
+# MCP filesystem server sandbox
+workspace/*
+!workspace/.gitkeep
+
+# Editors
 .idea/
+.vscode/
+.DS_Store
