@@ -1,14 +1,31 @@
 [project]
 name = "mcp-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "CLI research assistant: Claude as an MCP client wired to a custom arXiv MCP server plus the filesystem and fetch reference servers."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=0.51.0",
     "arxiv>=2.2.0",
-    "dotenv>=0.9.9",
     "mcp>=1.9.0",
     "nest-asyncio>=1.6.0",
     "python-dotenv>=1.1.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.11",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
